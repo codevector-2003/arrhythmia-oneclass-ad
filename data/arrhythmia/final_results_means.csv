@@ -1,0 +1,9 @@
+,Unsupervised | Preprocessed (50),Unsupervised | PCA Only (26),Unsupervised | Engineered (59),One-Class | Preprocessed (50),One-Class | PCA Only (26),One-Class | Engineered (59)
+Isolation Forest,0.8121,0.8075,0.8267,0.8441,0.8211,0.8498
+OC-SVM,0.8091,0.809,0.8151,0.8491,0.8315,0.8684
+LOF,0.8212,0.8073,0.8352,0.8522,0.8258,0.8703
+Elliptic Envelope,0.8197,0.8186,0.8306,0.8143,0.8272,0.8419
+ECOD,0.7951,0.81,0.8036,0.821,0.8162,0.827
+COPOD,0.7983,0.7967,0.8074,0.7935,0.8022,0.806
+HBOS,0.8017,0.7983,0.8194,0.8202,0.8097,0.8253
+kNN,0.8238,0.8188,0.8376,0.8478,0.8251,0.8632

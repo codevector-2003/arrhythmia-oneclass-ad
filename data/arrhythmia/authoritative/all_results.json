@@ -1,0 +1,217 @@
+{
+  "tab2_unsup": {
+    "Preprocessed (50)": {
+      "Isolation Forest": 0.8086,
+      "OC-SVM": 0.8091,
+      "LOF": 0.8212,
+      "Elliptic Envelope": 0.8197,
+      "ECOD": 0.7951,
+      "COPOD": 0.7983,
+      "HBOS": 0.8017,
+      "kNN": 0.8238
+    },
+    "PCA (26)": {
+      "Isolation Forest": 0.8067,
+      "OC-SVM": 0.809,
+      "LOF": 0.8073,
+      "Elliptic Envelope": 0.8186,
+      "ECOD": 0.81,
+      "COPOD": 0.7967,
+      "HBOS": 0.7983,
+      "kNN": 0.8188
+    },
+    "Engineered (59)": {
+      "Isolation Forest": 0.8264,
+      "OC-SVM": 0.8151,
+      "LOF": 0.8352,
+      "Elliptic Envelope": 0.8306,
+      "ECOD": 0.8036,
+      "COPOD": 0.8074,
+      "HBOS": 0.8194,
+      "kNN": 0.8376
+    }
+  },
+  "tab3_oneclass": {
+    "Preprocessed (50)": {
+      "Isolation Forest": 0.8453,
+      "OC-SVM": 0.8491,
+      "LOF": 0.8522,
+      "Elliptic Envelope": 0.8143,
+      "ECOD": 0.821,
+      "COPOD": 0.7935,
+      "HBOS": 0.8202,
+      "kNN": 0.8478
+    },
+    "PCA (26)": {
+      "Isolation Forest": 0.8238,
+      "OC-SVM": 0.8315,
+      "LOF": 0.8258,
+      "Elliptic Envelope": 0.8272,
+      "ECOD": 0.8162,
+      "COPOD": 0.8022,
+      "HBOS": 0.8097,
+      "kNN": 0.8251
+    },
+    "Engineered (59)": {
+      "Isolation Forest": 0.8455,
+      "OC-SVM": 0.8684,
+      "LOF": 0.8703,
+      "Elliptic Envelope": 0.8419,
+      "ECOD": 0.827,
+      "COPOD": 0.806,
+      "HBOS": 0.8253,
+      "kNN": 0.8632
+    }
+  },
+  "tab4_delta": {
+    "Preprocessed (50)": {
+      "Isolation Forest": 0.0367,
+      "OC-SVM": 0.04,
+      "LOF": 0.031,
+      "Elliptic Envelope": -0.0054,
+      "ECOD": 0.0259,
+      "COPOD": -0.0048,
+      "HBOS": 0.0185,
+      "kNN": 0.024
+    },
+    "PCA (26)": {
+      "Isolation Forest": 0.0171,
+      "OC-SVM": 0.0224,
+      "LOF": 0.0185,
+      "Elliptic Envelope": 0.0086,
+      "ECOD": 0.0063,
+      "COPOD": 0.0056,
+      "HBOS": 0.0114,
+      "kNN": 0.0064
+    },
+    "Engineered (59)": {
+      "Isolation Forest": 0.0191,
+      "OC-SVM": 0.0534,
+      "LOF": 0.0351,
+      "Elliptic Envelope": 0.0113,
+      "ECOD": 0.0234,
+      "COPOD": -0.0014,
+      "HBOS": 0.0059,
+      "kNN": 0.0256
+    }
+  },
+  "tab5_ablation": {
+    "LOF": {
+      "Preprocessed (50)": 0.8522,
+      "+ Statistical (4)": 0.8531,
+      "+ Distance-based (2)": 0.8527,
+      "+ Domain ECG (2)": 0.8701,
+      "+ PCA recon. error (1)": 0.8703
+    },
+    "OC-SVM": {
+      "Preprocessed (50)": 0.8491,
+      "+ Statistical (4)": 0.8492,
+      "+ Distance-based (2)": 0.8474,
+      "+ Domain ECG (2)": 0.8698,
+      "+ PCA recon. error (1)": 0.8684
+    },
+    "ECOD": {
+      "Preprocessed (50)": 0.821,
+      "+ Statistical (4)": 0.8168,
+      "+ Distance-based (2)": 0.817,
+      "+ Domain ECG (2)": 0.8271,
+      "+ PCA recon. error (1)": 0.827
+    },
+    "kNN": {
+      "Preprocessed (50)": 0.8478,
+      "+ Statistical (4)": 0.848,
+      "+ Distance-based (2)": 0.847,
+      "+ Domain ECG (2)": 0.8636,
+      "+ PCA recon. error (1)": 0.8632
+    }
+  },
+  "tab6_fullmetrics": {
+    "AUC": {
+      "Isolation Forest": 0.8455,
+      "OC-SVM": 0.8684,
+      "LOF": 0.8703,
+      "Elliptic Envelope": 0.8419,
+      "ECOD": 0.827,
+      "COPOD": 0.806,
+      "HBOS": 0.8253,
+      "kNN": 0.8632
+    },
+    "AP": {
+      "Isolation Forest": 0.837,
+      "OC-SVM": 0.8614,
+      "LOF": 0.8626,
+      "Elliptic Envelope": 0.8371,
+      "ECOD": 0.8147,
+      "COPOD": 0.788,
+      "HBOS": 0.8121,
+      "kNN": 0.8574
+    },
+    "F1": {
+      "Isolation Forest": 0.6783,
+      "OC-SVM": 0.7669,
+      "LOF": 0.7045,
+      "Elliptic Envelope": 0.6611,
+      "ECOD": 0.626,
+      "COPOD": 0.602,
+      "HBOS": 0.6723,
+      "kNN": 0.7079
+    },
+    "ACC": {
+      "Isolation Forest": 0.7522,
+      "OC-SVM": 0.7721,
+      "LOF": 0.7656,
+      "Elliptic Envelope": 0.7367,
+      "ECOD": 0.7279,
+      "COPOD": 0.7168,
+      "HBOS": 0.7411,
+      "kNN": 0.7678
+    }
+  },
+  "tab7_lowcont": {
+    "45.8%": {
+      "LOF": 0.8703,
+      "OC-SVM": 0.8684,
+      "kNN": 0.8632
+    },
+    "LC-10": {
+      "LOF": 0.8681,
+      "OC-SVM": 0.8741,
+      "kNN": 0.8666
+    },
+    "LC-10_std": {
+      "LOF": 0.0699,
+      "OC-SVM": 0.0759,
+      "kNN": 0.0679
+    },
+    "LC-5": {
+      "LOF": 0.8679,
+      "OC-SVM": 0.881,
+      "kNN": 0.8603
+    },
+    "LC-5_std": {
+      "LOF": 0.0983,
+      "OC-SVM": 0.0791,
+      "kNN": 0.0961
+    }
+  },
+  "ranks_oc": {
+    "OC-SVM": 1.6667,
+    "LOF": 1.6667,
+    "kNN": 3.3333,
+    "Isolation Forest": 4.3333,
+    "Elliptic Envelope": 4.6667,
+    "ECOD": 5.6667,
+    "HBOS": 6.6667,
+    "COPOD": 8.0
+  },
+  "ranks_unsup": {
+    "kNN": 1.0,
+    "Elliptic Envelope": 2.6667,
+    "LOF": 3.0,
+    "OC-SVM": 4.6667,
+    "Isolation Forest": 5.0,
+    "HBOS": 6.0,
+    "ECOD": 6.3333,
+    "COPOD": 7.3333
+  }
+}
